@@ -43,7 +43,6 @@ cask "caffeine"
 cask "discord"
 cask "chatgpt"
 cask "shottr"
-cask "caffeine" 
 # cash "zoom" - I don't want to install this by default
 
 # Fonts
